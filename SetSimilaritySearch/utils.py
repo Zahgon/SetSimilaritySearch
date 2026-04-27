@@ -4,71 +4,67 @@ import numpy as np
 
 
 def _jaccard_overlap_threshold_func(x: int, t: float) -> int:
-    return int(x * t)
+    pass
 
 
 _jaccard_overlap_index_threshold_func = _jaccard_overlap_threshold_func
 
 
 def _cosine_overlap_threshold_func(x: int, t: float) -> int:
-    return int(np.sqrt(x) * t)
+    pass
 
 
 _cosine_overlap_index_threshold_func = _cosine_overlap_threshold_func
 
 
 def _containment_overlap_threshold_func(x: int, t: float) -> int:
-    return int(x * t)
+    pass
 
 
 def _containment_overlap_index_threshold_func(x: int, t: float) -> int:
-    return 1
+    pass
 
 
 def _containment_min_overlap_threshold_func(x: int, t: float) -> int:
-    return int(x * t)
+    pass
 
 
 def _containment_min_overlap_index_threshold_func(x: int, t: float) -> int:
-    return int(x * t)
+    pass
 
 
 def _jaccard_position_filter(l1: int, l2: int, p1: int, p2: int, t: float) -> bool:
-    return float(min(l1 - p1, l2 - p2)) / float(max(l1, l2)) >= t
+    pass
 
 
 def _cosine_position_filter(l1: int, l2: int, p1: int, p2: int, t: float) -> bool:
-    return float(min(l1 - p1, l2 - p2)) / np.sqrt(max(l1, l2)) >= t
+    pass
 
 
 def _containment_position_filter(l1: int, l2: int, p1: int, p2: int, t: float) -> bool:
-    return float(min(l1 - p1, l2 - p2)) / float(l1) >= t
+    pass
 
 
 def _containment_min_position_filter(
     l1: int, l2: int, p1: int, p2: int, t: float
 ) -> bool:
-    return float(min(l1 - p1, l2 - p2)) / float(max(l1, l2)) >= t
+    pass
 
 
 def _jaccard(s1: float, s2: float, l1: int, l2: int) -> float:
-    i = len(np.intersect1d(s1, s2, assume_unique=True))
-    return float(i) / float(l1 + l2 - i)
+    pass
 
 
 def _cosine(s1: float, s2: float, l1: int, l2: int) -> float:
-    i = len(np.intersect1d(s1, s2, assume_unique=True))
-    return float(i) / np.sqrt(float(l1 * l2))
+    pass
 
 
 def _containment(s1: float, s2: float, l1: int, l2: int) -> float:
-    i = len(np.intersect1d(s1, s2, assume_unique=True))
-    return float(i) / float(l1)
+    pass
 
 
 def _containment_min(s1: float, s2: float, l1: int, l2: int) -> float:
-    i = len(np.intersect1d(s1, s2, assume_unique=True))
-    return (float(i)) / (float(max(l1, l2)))
+    pass
 
 
 _similarity_funcs = {
